@@ -1,0 +1,7 @@
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.list-group-item {
+    transition: background-color 0.15s ease;
+}
